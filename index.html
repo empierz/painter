@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painter</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="app">
+        <div id="menu-bar"></div>
+        <div id="property-bar"></div>
+        <div id="workspace">
+            <div id="toolbar"></div>
+            <div id="canvas-container">
+                <div id="canvas-wrapper"></div>
+            </div>
+            <div id="panels-right">
+                <div id="color-panel" class="panel">
+                    <div class="panel-header">Color</div>
+                    <div class="panel-body"></div>
+                </div>
+                <div id="layer-panel" class="panel">
+                    <div class="panel-header">Layers</div>
+                    <div class="panel-body"></div>
+                </div>
+                <div id="history-panel" class="panel">
+                    <div class="panel-header">History</div>
+                    <div class="panel-body"></div>
+                </div>
+            </div>
+        </div>
+        <div id="status-bar"></div>
+    </div>
+    <div id="dialog-overlay" class="hidden"></div>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
